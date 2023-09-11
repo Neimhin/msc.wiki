@@ -1,1 +1,2 @@
-Welcome to the msc wiki!
+# TODO
+- [ ] find a dissertation topic and supervisor
