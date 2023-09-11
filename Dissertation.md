@@ -10,4 +10,6 @@ The task is to develop and implement a partial equivalent to the [ECH](https://d
 - - protects the SNI from leaking
 - - not yet ready for internet deployment
 - Server Name Indication [SNI](https://www.cloudflare.com/en-gb/learning/ssl/what-is-sni/)
-- - 
+- - problem: one server (one IP address) may host multiple websites
+- - each website may have its own certificates
+- - SNI allows clients to specify during the TLS handshake which website they are trying to access on the particular IP address
