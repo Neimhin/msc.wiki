@@ -19,3 +19,9 @@ The task is to develop and implement a partial equivalent to the [ECH](https://d
 - Application-Layer Protocol Negotiation [ALPN](https://en.wikipedia.org/wiki/Application-Layer_Protocol_Negotiation)
 - - allows clients and servers to choose a protocol (HTTP/1.1, HTTP/2, HTTPS) without additional round trips
 - - included in the client hello message is a list of the client's supported protocols
+
+## Compare censorship experienced in Ireland with another country, Stephen Farrell
+
+
+- Open Observatory of Network Interference [OONI](https://ooni.org/)
+- - researches censorship on the internet
