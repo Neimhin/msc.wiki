@@ -18,3 +18,4 @@ The task is to develop and implement a partial equivalent to the [ECH](https://d
 - - SNI allows clients to specify during the TLS handshake which website they are trying to access on the particular IP address
 - Application-Layer Protocol Negotiation (ALPN)
 - - allows clients and servers to choose a protocol (HTTP/1.1, HTTP/2, HTTPS) without additional round trips
+- - included in the client hello message is a list of the client's supported protocols
