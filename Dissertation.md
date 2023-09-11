@@ -14,8 +14,8 @@ The task is to develop and implement a partial equivalent to the [ECH](https://d
 - Server Name Indication [SNI](https://www.cloudflare.com/en-gb/learning/ssl/what-is-sni/)
 - - problem: one server (one IP address) may host multiple websites
 - - each website may have its own certificates
-- - includes hostname in the Client Hello message
+- - includes hostname in the Client Helhttps://en.wikipedia.org/wiki/Application-Layer_Protocol_Negotiationlo message
 - - SNI allows clients to specify during the TLS handshake which website they are trying to access on the particular IP address
-- Application-Layer Protocol Negotiation (ALPN)
+- Application-Layer Protocol Negotiation [ALPN](https://en.wikipedia.org/wiki/Application-Layer_Protocol_Negotiation)
 - - allows clients and servers to choose a protocol (HTTP/1.1, HTTP/2, HTTPS) without additional round trips
 - - included in the client hello message is a list of the client's supported protocols
