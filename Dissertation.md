@@ -1,9 +1,8 @@
-
-
-# Disseration Exploration
-
+# Original Dissertation Proposal
 ## Develop a “stealthy” Encrypted Client Hello (ECH) scheme, Stephen Farrell
 The task is to develop and implement a partial equivalent to the [ECH](https://datatracker.ietf.org/doc/draft-ietf-tls-esni/) scheme, that could be adopted by co-operating TLS clients and servers but that does not “stand out” and hence could be deployed (albeit at limited scale) if the standard approach to ECH fails to be widely deployed due to blocking of the ECH ClientHello extension. The implementation may use any widely used TLS library (e.g. OpenSSL, boringssl, NSS or other equivalents). Aside from not standing out, the main requirement is to be able to hide the SNI and APLN values to be used in the TLS session.
+
+# ECH Background
 - Client Hello
 - -  The client initiates the handshake by sending a "hello" message to the server. The message will include which TLS version the client supports, the cipher suites supported, and a string of random bytes known as the "client random."
 - Encrypted Client Hello [ECH](https://blog.cloudflare.com/encrypted-client-hello/)
@@ -19,6 +18,12 @@ The task is to develop and implement a partial equivalent to the [ECH](https://d
 - Application-Layer Protocol Negotiation [ALPN](https://en.wikipedia.org/wiki/Application-Layer_Protocol_Negotiation)
 - - allows clients and servers to choose a protocol (HTTP/1.1, HTTP/2, HTTPS) without additional round trips
 - - included in the client hello message is a list of the client's supported protocols
+
+
+# Disseration Exploration
+
+
+
 
 ## Compare censorship experienced in Ireland with another country, Stephen Farrell
 
