@@ -1,6 +1,7 @@
 # Work Schedule
 1: Monday 18 September 23
 - [ ] present project plan to Stephen Farrell (Friday 22nd September, 2pm, Stephen's office)
+
 2: Monday 25 September 23
 3: Monday 02 October 23
 4: Monday 09 October 23
