@@ -1,5 +1,6 @@
 # Work Schedule
-
+## Week 0. Monday 11 September 23
+- [ ] write a blog post about ECH, the great firewall of china, and TOR
 ## Week 1. Monday 18 September 23
 - [ ] present project plan to Stephen Farrell (Friday 22nd September, 2pm, Stephen's office)
 ## Week 2. Monday 25 September 23
