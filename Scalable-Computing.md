@@ -1,3 +1,3 @@
 Lecturer: Ciaran McGoldrick
 
-[[Scalable Computing - Assignment 1]]
+[[Assignment 1|Scalable Computing - Assignment 1]]
