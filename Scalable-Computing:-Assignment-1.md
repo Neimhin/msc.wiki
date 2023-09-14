@@ -1,6 +1,11 @@
 # Single Page Review of Two Peer-reviewed Papers on Scalability of Distributed Ledger Technology
 
 ## Journal Paper: [Blockchian-enabled Federated Learning: A Survey](https://dl.acm.org/doi/10.1145/3524104)
+
+### Summary
+
+
+### Assignment Questions
 i. key findings/conclusions/contributions that **you** think are valuable
 
 ii. tech insights provided to **you**
@@ -8,6 +13,18 @@ ii. tech insights provided to **you**
 iii. insights relevant to scalability
 
 ## Journal Paper: [A Scalable Multi-Layer PBFT Consensus For Blockchain](https://ieeexplore.ieee.org/document/9279277/)
+
+### Summary
+PBFT: Practical Byzantine Fault Tolerance is a fault tolerance mechanism described in a 1999 paper. It tackles situations where many nodes are interacting but some of the nodes are faulty or malicious (Miguel and Liskov 1999). Miguel and Liskov originally used the algorithm to implement a Network File System (NFS) as a demonstration of the algorithm's utility.
+
+They make an assumption about the Byzantine fault model:
+> We use a Byzantine failure model, i.e., faulty nodes
+> may behave arbitrarily, subject only to the restriction
+> mentioned below. We assume independent node failures.
+> ­­— <cite>Miguel and Liskov 1999</cite>
+
+
+### Assignment Questions
 i. key findings/conclusions/contributions that **you** think are valuable
 
 ii. tech insights provided to **you**
