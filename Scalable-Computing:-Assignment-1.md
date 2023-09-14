@@ -21,7 +21,7 @@ They make an assumption about the Byzantine fault model:
 > We use a Byzantine failure model, i.e., faulty nodes
 > may behave arbitrarily, subject only to the restriction
 > mentioned below. We assume independent node failures.
-> ­­— <cite>Miguel and Liskov 1999</cite>
+> > ­­— <cite>Miguel and Liskov 1999</cite>
 
 
 ### Assignment Questions
