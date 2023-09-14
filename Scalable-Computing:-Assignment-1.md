@@ -38,6 +38,9 @@ PBFT has a bottleneck in node scalability (how many nodes can participate in the
 #### Single Layer PBFT.
 
 ![Screenshot from 2023-09-14 13-40-31](https://github.com/Neimhin/msc/assets/63593371/eae7a4f8-1aeb-43d8-9071-4d7d70f7b6e2)
+A client sends a reuest to the networks header node (Replica 0). Replica 0 propogates a pre-prepare message. Nodes that receive pre-prepare messages propogate a prepare message. Nodes that receive prepare messages propogate a commit message. Nodes that receive a commit message reply to Replica 0. The primary node can then check how many nodes replied and thus make a judgement about whether consensus was reached.
+Faulty nodes don't follow this protocol, but the system can tolerate a certain number of faulty nodes.
+If the system has $3f+1$ replicas then the client must receive at least $f+1$ replies, where $f$ is the number of faulty nodes.
 
 
 ### Assignment Questions
