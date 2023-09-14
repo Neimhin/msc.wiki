@@ -2,6 +2,8 @@
 
 ## Journal Paper: [Blockchian-enabled Federated Learning: A Survey](https://dl.acm.org/doi/10.1145/3524104)
 
+## Journal Paper: [A Scalable Multi-Layer PBFT Consensus For Blockchain](https://ieeexplore.ieee.org/document/9279277/)
+
 
 ## First Pass Scan of Papers
 ### NON-JOURNAL ARTICLE: Two-layered Blockchain for Federated Learning on Mobile Edge Network
