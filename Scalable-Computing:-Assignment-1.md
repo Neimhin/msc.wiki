@@ -1,7 +1,7 @@
 # Single Page Review of Two Peer-reviewed Papers on Scalability of Distributed Ledger Technology
 
 ## First Pass Scan of Papers
-### Two-layered Blockchain for Federated Learning on Mobile Edge Network
+### NON-JOURNAL ARTICLE: Two-layered Blockchain for Federated Learning on Mobile Edge Network
 The top layer blockchain is the Global Model Update Chain (GMUC). This chain hosts information about the global consolidated model and is used to federate tasks to the inferior chains, the Local Model Update Chains (LMUC).
 ```bibtex
 ﻿
@@ -82,7 +82,7 @@ DA = {2023-09-14},
 }
 ```
 
-## CycLedger: A Scalable and Secure Parallel Protocol for Distributed Ledger via Sharding
+## NON-JOURNAL ARTICLE: CycLedger: A Scalable and Secure Parallel Protocol for Distributed Ledger via Sharding
 ```bibtex
 ﻿
 @article{ WOS:000732814400001,
@@ -110,7 +110,39 @@ Abstract = {Federated learning (FL) is seen as a road towards privacy-preserving
    The GMUC is proposed to provide both security and efficiency by
    preventing mobile edge computing (MEC) nodes from malfunctioning and
    dividing it into logically-isolated FL task-specific chains. Then, a
-   reputation-learning based incentive mechanism is introduced to make the
+   reputationn Systems; Engineering, Electrical \& Electronic;
+   Telecommunications},
+Author-Email = {syguo@bupt.edu.cn},
+Affiliations = {Beijing University of Posts \& Telecommunications},
+Funding-Acknowledgement = {National Key R\&D Program of China {[}2018YFE0205502]},
+Funding-Text = {This work was funded by National Key R\&D Program of China
+   (2018YFE0205502). (Corresponding author: Shaoyong Guo.)},
+Cited-References = {{[}Anonymous], 2018, BISCOTTI LEDGER PRIV.
+   Bao XL, 2019, 5TH INTERNATIONAL CONFERENCE ON BIG DATA COMPUTING AND COMMUNICATIONS (BIGCOM 2019), P151, DOI 10.1109/BIGCOM.2019.00030.
+   Debbah M., 2018, IEEE GLOB COMM CONF, P1, DOI 10.1109/TCOMM.2019.2956472.
+   Doku R, 2019, 2019 IEEE 20TH INTERNATIONAL CONFERENCE ON INFORMATION REUSE AND INTEGRATION FOR DATA SCIENCE (IRI 2019), P184, DOI 10.1109/IRI.2019.00039.
+   Kang JW, 2019, IEEE INTERNET THINGS, V6, P4660, DOI 10.1109/JIOT.2018.2875542.
+   Kim HG, 2020, IEEE T CIRC SYST VID, V30, P917, DOI {[}10.1109/TCSVT.2019.2898732, 10.1109/bmsb47279.2019.8971903].
+   Konecny J., 2016, CORR.
+   Majeed U, 2019, P 20 AS PAC NETW OP, P1, DOI DOI 10.23919/APNOMS.2019.8892848.
+   Popovski P, 2018, IEEE NETWORK, V32, P16, DOI 10.1109/MNET.2018.1700258.
+   Salah K, 2019, IEEE ACCESS, V7, P10127, DOI 10.1109/ACCESS.2018.2890507.
+   Sidhu J, 2017, 2017 26TH INTERNATIONAL CONFERENCE ON COMPUTER COMMUNICATION AND NETWORKS (ICCCN 2017).
+   Thakkar P, 2018, I S MOD ANAL SIM COM, P264, DOI 10.1109/MASCOTS.2018.00034.
+   Zappone A, 2019, IEEE T COMMUN, V67, P7331, DOI 10.1109/TCOMM.2019.2924010.
+   Zhang XH, 2019, IEEE ACCESS, V7, P58241, DOI 10.1109/ACCESS.2018.2890736.
+   Zhang YR, 2016, J SIGNAL PROCESS SYS, V83, P241, DOI 10.1007/s11265-015-1038-9.},
+Number-of-Cited-References = {15},
+Times-Cited = {4},
+Usage-Count-Last-180-days = {6},
+Usage-Count-Since-2013 = {26},
+Journal-ISO = {IEEE Netw.},
+Doc-Delivery-Number = {1C1UJ},
+Web-of-Science-Index = {Science Citation Index Expanded (SCI-EXPANDED)},
+Unique-ID = {WOS:000732814400001},
+DA = {2023-09-14},
+}
+```-learning based incentive mechanism is introduced to make the
    participant local devices more trustful with the reward implemented by a
    smart contract. Finally, a case study is given to show that the proposed
    framework performs well in terms of FL learning accuracy and blockchain
