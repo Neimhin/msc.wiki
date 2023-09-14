@@ -5,6 +5,8 @@
 ## Journal Paper: [A Scalable Multi-Layer PBFT Consensus For Blockchain](https://ieeexplore.ieee.org/document/9279277/)
 
 
+ii. tech insights provided to **you**
+
 ## First Pass Scan of Papers
 ### NON-JOURNAL ARTICLE: Two-layered Blockchain for Federated Learning on Mobile Edge Network
 The top layer blockchain is the Global Model Update Chain (GMUC). This chain hosts information about the global consolidated model and is used to federate tasks to the inferior chains, the Local Model Update Chains (LMUC).
