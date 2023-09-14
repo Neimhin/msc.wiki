@@ -2,4 +2,81 @@
 
 ## First Pass Scan of Papers
 ### Two-layered Blockchain for Federated Learning on Mobile Edge Network
-[bibtex](﻿ @article{ WOS:000732814400001, Author = {Peng, Lei and Yang, Zhixiang and Guo, Shaoyong and Qiu, Xuesong and Li,    Wenjing and Yu, Peng}, Title = {Two-Layered Blockchain Architecture for Federated Learning over Mobile    Edge Network}, Journal = {IEEE NETWORK}, Year = {2022}, Volume = {36}, Number = {1}, Pages = {45-51}, Month = {JAN-FEB}, Abstract = {Federated learning (FL) is seen as a road towards privacy-preserving    distributed artificial intelligence (AI) while keeping the raw training    data on the local device. By leveraging blockchain, this paper puts    forward a blockchain and FL fusioned framework to manage the security    and trust issues when applying FL over mobile edge networks. First, a    two-layered architecture is proposed that consists of two types of    blockchains: local model update chain (LMUC) assisted by    device-to-device (D2D) communication and global model update chain    (GMUC) supporting task sharding. D2D-assisted LMUC is designed to    chronologically and efficiently record all of the local model training    results, which can help to form a long-term reputation of local devices.    The GMUC is proposed to provide both security and efficiency by    preventing mobile edge computing (MEC) nodes from malfunctioning and    dividing it into logically-isolated FL task-specific chains. Then, a    reputation-learning based incentive mechanism is introduced to make the    participant local devices more trustful with the reward implemented by a    smart contract. Finally, a case study is given to show that the proposed    framework performs well in terms of FL learning accuracy and blockchain    time delay.}, Publisher = {IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC}, Address = {445 HOES LANE, PISCATAWAY, NJ 08855-4141 USA}, Type = {Article}, Language = {English}, Affiliation = {Guo, SY (Corresponding Author), Beijing Univ Posts \& Telecommun, State Key Lab Networking \& Switching Technol, Beijing 100876, Peoples R China.    Peng, Lei; Yang, Zhixiang; Guo, Shaoyong; Qiu, Xuesong; Li, Wenjing; Yu, Peng, Beijing Univ Posts \& Telecommun, State Key Lab Networking \& Switching Technol, Beijing 100876, Peoples R China.}, DOI = {10.1109/MNET.011.2000339}, EarlyAccessDate = {JAN 2021}, ISSN = {0890-8044}, EISSN = {1558-156X}, Keywords = {blockchain; federated learning; security; trustful mobile edge network}, Research-Areas = {Computer Science; Engineering; Telecommunications}, Web-of-Science-Categories  = {Computer Science, Hardware \& Architecture; Computer Science,    Information Systems; Engineering, Electrical \& Electronic;    Telecommunications}, Author-Email = {syguo@bupt.edu.cn}, Affiliations = {Beijing University of Posts \& Telecommunications}, Funding-Acknowledgement = {National Key R\&D Program of China {[}2018YFE0205502]}, Funding-Text = {This work was funded by National Key R\&D Program of China    (2018YFE0205502). (Corresponding author: Shaoyong Guo.)}, Cited-References = {{[}Anonymous], 2018, BISCOTTI LEDGER PRIV.    Bao XL, 2019, 5TH INTERNATIONAL CONFERENCE ON BIG DATA COMPUTING AND COMMUNICATIONS (BIGCOM 2019), P151, DOI 10.1109/BIGCOM.2019.00030.    Debbah M., 2018, IEEE GLOB COMM CONF, P1, DOI 10.1109/TCOMM.2019.2956472.    Doku R, 2019, 2019 IEEE 20TH INTERNATIONAL CONFERENCE ON INFORMATION REUSE AND INTEGRATION FOR DATA SCIENCE (IRI 2019), P184, DOI 10.1109/IRI.2019.00039.    Kang JW, 2019, IEEE INTERNET THINGS, V6, P4660, DOI 10.1109/JIOT.2018.2875542.    Kim HG, 2020, IEEE T CIRC SYST VID, V30, P917, DOI {[}10.1109/TCSVT.2019.2898732, 10.1109/bmsb47279.2019.8971903].    Konecny J., 2016, CORR.    Majeed U, 2019, P 20 AS PAC NETW OP, P1, DOI DOI 10.23919/APNOMS.2019.8892848.    Popovski P, 2018, IEEE NETWORK, V32, P16, DOI 10.1109/MNET.2018.1700258.    Salah K, 2019, IEEE ACCESS, V7, P10127, DOI 10.1109/ACCESS.2018.2890507.    Sidhu J, 2017, 2017 26TH INTERNATIONAL CONFERENCE ON COMPUTER COMMUNICATION AND NETWORKS (ICCCN 2017).    Thakkar P, 2018, I S MOD ANAL SIM COM, P264, DOI 10.1109/MASCOTS.2018.00034.    Zappone A, 2019, IEEE T COMMUN, V67, P7331, DOI 10.1109/TCOMM.2019.2924010.    Zhang XH, 2019, IEEE ACCESS, V7, P58241, DOI 10.1109/ACCESS.2018.2890736.    Zhang YR, 2016, J SIGNAL PROCESS SYS, V83, P241, DOI 10.1007/s11265-015-1038-9.}, Number-of-Cited-References = {15}, Times-Cited = {4}, Usage-Count-Last-180-days = {6}, Usage-Count-Since-2013 = {26}, Journal-ISO = {IEEE Netw.}, Doc-Delivery-Number = {1C1UJ}, Web-of-Science-Index = {Science Citation Index Expanded (SCI-EXPANDED)}, Unique-ID = {WOS:000732814400001}, DA = {2023-09-14}, })
+```bibtex
+﻿
+@article{ WOS:000732814400001,
+Author = {Peng, Lei and Yang, Zhixiang and Guo, Shaoyong and Qiu, Xuesong and Li,
+   Wenjing and Yu, Peng},
+Title = {Two-Layered Blockchain Architecture for Federated Learning over Mobile
+   Edge Network},
+Journal = {IEEE NETWORK},
+Year = {2022},
+Volume = {36},
+Number = {1},
+Pages = {45-51},
+Month = {JAN-FEB},
+Abstract = {Federated learning (FL) is seen as a road towards privacy-preserving
+   distributed artificial intelligence (AI) while keeping the raw training
+   data on the local device. By leveraging blockchain, this paper puts
+   forward a blockchain and FL fusioned framework to manage the security
+   and trust issues when applying FL over mobile edge networks. First, a
+   two-layered architecture is proposed that consists of two types of
+   blockchains: local model update chain (LMUC) assisted by
+   device-to-device (D2D) communication and global model update chain
+   (GMUC) supporting task sharding. D2D-assisted LMUC is designed to
+   chronologically and efficiently record all of the local model training
+   results, which can help to form a long-term reputation of local devices.
+   The GMUC is proposed to provide both security and efficiency by
+   preventing mobile edge computing (MEC) nodes from malfunctioning and
+   dividing it into logically-isolated FL task-specific chains. Then, a
+   reputation-learning based incentive mechanism is introduced to make the
+   participant local devices more trustful with the reward implemented by a
+   smart contract. Finally, a case study is given to show that the proposed
+   framework performs well in terms of FL learning accuracy and blockchain
+   time delay.},
+Publisher = {IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC},
+Address = {445 HOES LANE, PISCATAWAY, NJ 08855-4141 USA},
+Type = {Article},
+Language = {English},
+Affiliation = {Guo, SY (Corresponding Author), Beijing Univ Posts \& Telecommun, State Key Lab Networking \& Switching Technol, Beijing 100876, Peoples R China.
+   Peng, Lei; Yang, Zhixiang; Guo, Shaoyong; Qiu, Xuesong; Li, Wenjing; Yu, Peng, Beijing Univ Posts \& Telecommun, State Key Lab Networking \& Switching Technol, Beijing 100876, Peoples R China.},
+DOI = {10.1109/MNET.011.2000339},
+EarlyAccessDate = {JAN 2021},
+ISSN = {0890-8044},
+EISSN = {1558-156X},
+Keywords = {blockchain; federated learning; security; trustful mobile edge network},
+Research-Areas = {Computer Science; Engineering; Telecommunications},
+Web-of-Science-Categories  = {Computer Science, Hardware \& Architecture; Computer Science,
+   Information Systems; Engineering, Electrical \& Electronic;
+   Telecommunications},
+Author-Email = {syguo@bupt.edu.cn},
+Affiliations = {Beijing University of Posts \& Telecommunications},
+Funding-Acknowledgement = {National Key R\&D Program of China {[}2018YFE0205502]},
+Funding-Text = {This work was funded by National Key R\&D Program of China
+   (2018YFE0205502). (Corresponding author: Shaoyong Guo.)},
+Cited-References = {{[}Anonymous], 2018, BISCOTTI LEDGER PRIV.
+   Bao XL, 2019, 5TH INTERNATIONAL CONFERENCE ON BIG DATA COMPUTING AND COMMUNICATIONS (BIGCOM 2019), P151, DOI 10.1109/BIGCOM.2019.00030.
+   Debbah M., 2018, IEEE GLOB COMM CONF, P1, DOI 10.1109/TCOMM.2019.2956472.
+   Doku R, 2019, 2019 IEEE 20TH INTERNATIONAL CONFERENCE ON INFORMATION REUSE AND INTEGRATION FOR DATA SCIENCE (IRI 2019), P184, DOI 10.1109/IRI.2019.00039.
+   Kang JW, 2019, IEEE INTERNET THINGS, V6, P4660, DOI 10.1109/JIOT.2018.2875542.
+   Kim HG, 2020, IEEE T CIRC SYST VID, V30, P917, DOI {[}10.1109/TCSVT.2019.2898732, 10.1109/bmsb47279.2019.8971903].
+   Konecny J., 2016, CORR.
+   Majeed U, 2019, P 20 AS PAC NETW OP, P1, DOI DOI 10.23919/APNOMS.2019.8892848.
+   Popovski P, 2018, IEEE NETWORK, V32, P16, DOI 10.1109/MNET.2018.1700258.
+   Salah K, 2019, IEEE ACCESS, V7, P10127, DOI 10.1109/ACCESS.2018.2890507.
+   Sidhu J, 2017, 2017 26TH INTERNATIONAL CONFERENCE ON COMPUTER COMMUNICATION AND NETWORKS (ICCCN 2017).
+   Thakkar P, 2018, I S MOD ANAL SIM COM, P264, DOI 10.1109/MASCOTS.2018.00034.
+   Zappone A, 2019, IEEE T COMMUN, V67, P7331, DOI 10.1109/TCOMM.2019.2924010.
+   Zhang XH, 2019, IEEE ACCESS, V7, P58241, DOI 10.1109/ACCESS.2018.2890736.
+   Zhang YR, 2016, J SIGNAL PROCESS SYS, V83, P241, DOI 10.1007/s11265-015-1038-9.},
+Number-of-Cited-References = {15},
+Times-Cited = {4},
+Usage-Count-Last-180-days = {6},
+Usage-Count-Since-2013 = {26},
+Journal-ISO = {IEEE Netw.},
+Doc-Delivery-Number = {1C1UJ},
+Web-of-Science-Index = {Science Citation Index Expanded (SCI-EXPANDED)},
+Unique-ID = {WOS:000732814400001},
+DA = {2023-09-14},
+}
+```
