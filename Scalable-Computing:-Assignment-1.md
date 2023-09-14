@@ -23,6 +23,18 @@ They make an assumption about the Byzantine fault model:
 > mentioned below. We assume independent node failures.
 > > ­­— <cite>Miguel and Liskov 1999</cite>
 
+- Node Scalability
+How many nodes can the system have while maintaining throughput, correctness, security etc.?
+Bitcoin's security and correctness remain strong with increased numbers of nodes, but the computational expense also increases (BitCoin operations consume 0.1% - 0.3% of global electricity). Bitcoin suffers from transaction confirmation latency and low throughput. Adding more nodes does not necessarily increase the number of transactions that can take place.
+
+Bitcoin is a public blockchain. Private blockchains have different requirements for the properties of the ledger and the consensus algorithm so they might use lighter protocols; PBFT, Paxos, Raft.
+
+Some protocols assume that nodes may crash but they don't act arbitrarily, i.e. maliciously.
+
+PBFT has been adopted by IBM and J.P. Morgan for private and consortium chains.
+
+PBFT has a bottleneck in node scalability (how many nodes can participate in the system). The paper introduces a proposed method for improving node scalability of PBFT. The proposition essentially boils down to adding a second layer with subnetworks ensuring the number of connections is not on the order of $N^2$.
+
 
 ### Assignment Questions
 i. key findings/conclusions/contributions that **you** think are valuable
