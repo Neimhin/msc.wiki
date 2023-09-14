@@ -2,12 +2,16 @@
 
 ## Journal Paper: [Blockchian-enabled Federated Learning: A Survey](https://dl.acm.org/doi/10.1145/3524104)
 i. key findings/conclusions/contributions that **you** think are valuable
+
 ii. tech insights provided to **you**
+
 iii. insights relevant to scalability
 
 ## Journal Paper: [A Scalable Multi-Layer PBFT Consensus For Blockchain](https://ieeexplore.ieee.org/document/9279277/)
 i. key findings/conclusions/contributions that **you** think are valuable
+
 ii. tech insights provided to **you**
+
 iii. insights relevant to scalability
 
 ## First Pass Scan of Papers
