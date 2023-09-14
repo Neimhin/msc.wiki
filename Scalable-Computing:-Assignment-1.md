@@ -35,6 +35,10 @@ PBFT has been adopted by IBM and J.P. Morgan for private and consortium chains.
 
 PBFT has a bottleneck in node scalability (how many nodes can participate in the system). The paper introduces a proposed method for improving node scalability of PBFT. The proposition essentially boils down to adding a second layer with subnetworks ensuring the number of connections is not on the order of $N^2$.
 
+#### Single Layer PBFT.
+
+![Screenshot from 2023-09-14 13-40-31](https://github.com/Neimhin/msc/assets/63593371/eae7a4f8-1aeb-43d8-9071-4d7d70f7b6e2)
+
 
 ### Assignment Questions
 i. key findings/conclusions/contributions that **you** think are valuable
