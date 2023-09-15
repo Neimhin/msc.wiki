@@ -7,3 +7,5 @@ Lecturer: Ciaran McGoldrick
 **Gustafson's Law**: [wikipedia](https://en.wikipedia.org/wiki/Gustafson%27s_law#Derivation)
 
 **IPC**: Instructions per cycle, may be more than the CPU's cycles per second.
+
+**Dennard Scaling**: Power use of chips roughly in proportion with the area.
