@@ -1,3 +1,7 @@
+### Slide Task
+Being able to articulate a large complex idea in a very short number of sentences.
+The task of distillation takes time and consideration.
+
 # Single Page Review of Two Peer-reviewed Papers on Scalability of Distributed Ledger Technology
 
 
@@ -6,10 +10,6 @@
 [[part 2|Scalable Computing: Assignment 1: Part 2]]
 
 [[combined|Scalable Computing: Assignment 1: Combined]]
-
-### Slide Task
-Being able to articulate a large complex idea in a very short number of sentences.
-The task of distillation takes time and consideration.
 
 
 
