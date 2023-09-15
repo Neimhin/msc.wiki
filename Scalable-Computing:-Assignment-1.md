@@ -2,6 +2,8 @@
 
 ## Journal Paper: [MSTDB: A Hybrid Storage-Empowered Scalable Semantic Blockchain Database](https://ieeexplore.ieee.org/document/9942353)
 
+[[part 1|Scalable Computing: Assignment 1: Part 1]]
+
 ### Assignment Questions
 i. key findings/conclusions/contributions that **you** think are valuable
 
