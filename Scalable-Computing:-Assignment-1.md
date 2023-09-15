@@ -2,7 +2,9 @@
 
 
 [[part 1|Scalable Computing: Assignment 1: Part 1]]
+
 [[part 2|Scalable Computing: Assignment 1: Part 2]]
+
 [[combined|Scalable Computing: Assignment 1: Combined]]
 
 
