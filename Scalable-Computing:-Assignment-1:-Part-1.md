@@ -8,6 +8,8 @@ Bitcoin provides limited query APIs, getBlockByHash, getBlockByNum).
 Aim: "to build a semantic query layer on the top of a hybrid blockchain storage."
 Plan: store bulk of data off-chain, but maintain index and semantic meta data on chain.
 
+IS: instruction set.
+
 ## Assignment Questions
 i. key findings/conclusions/contributions that you think are valuable
 
