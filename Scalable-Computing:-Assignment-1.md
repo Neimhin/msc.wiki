@@ -1,9 +1,6 @@
 # Single Page Review of Two Peer-reviewed Papers on Scalability of Distributed Ledger Technology
 
-## Journal Paper: [Blockchian-enabled Federated Learning: A Survey](https://dl.acm.org/doi/10.1145/3524104)
-
-### Summary
-
+## Journal Paper: [MSTDB: A Hybrid Storage-Empowered Scalable Semantic Blockchain Database](https://ieeexplore.ieee.org/document/9942353)
 
 ### Assignment Questions
 i. key findings/conclusions/contributions that **you** think are valuable
@@ -11,6 +8,8 @@ i. key findings/conclusions/contributions that **you** think are valuable
 ii. tech insights provided to **you**
 
 iii. insights relevant to scalability
+
+
 
 ## Journal Paper: [A Scalable Multi-Layer PBFT Consensus For Blockchain](https://ieeexplore.ieee.org/document/9279277/)
 
@@ -51,6 +50,7 @@ ii. tech insights provided to **you**
 iii. insights relevant to scalability
 
 ## First Pass Scan of Papers
+## Journal Paper: [Blockchian-enabled Federated Learning: A Survey](https://dl.acm.org/doi/10.1145/3524104)
 ### NON-JOURNAL ARTICLE: Two-layered Blockchain for Federated Learning on Mobile Edge Network
 The top layer blockchain is the Global Model Update Chain (GMUC). This chain hosts information about the global consolidated model and is used to federate tasks to the inferior chains, the Local Model Update Chains (LMUC).
 ```bibtex
