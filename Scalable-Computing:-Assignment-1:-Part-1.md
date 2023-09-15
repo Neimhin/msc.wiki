@@ -9,6 +9,7 @@ i. findings/conclusions/contributions that you find valuable
 ii. tech insights to you
 - 1. Reputation-based DLTs are susceptible to centralization because high-end nodes can process and produce trafic at such speeds that lower end nodes are locked out of the consensus mechanism.
 - 2. Network failures result in wasted computational and network time, so nodes that wish the best for their neighbours (and themselves) should avoid creating situations in which network failures (dropped packets etc.) are likely to occur. Congestion may result in a node exhausting its memory resources, which may cause it to start swapping to disk wasting disk write resources. High CPU usage could cause system instability, cause the node to crash, or cause errors in the computation.
+- 3. DLT systems can be evaluated with simulations. Healthor is evaluated using OMNeT++.
 
 iii. contributions of relevance to scalability
 - 1. The idea that high-end nodes in a distributed system should be conscientious and compassionate to their lower spec neighbours in the service of performance and reliability is interesting. We could even take this idea further to consider a distributed collective conscientiousness and compassion towards weaker nodes to avoid errors and wasting resources.
