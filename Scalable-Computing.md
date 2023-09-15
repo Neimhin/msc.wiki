@@ -1,3 +1,5 @@
 Lecturer: Ciaran McGoldrick
 
 [[Assignment 1|Scalable Computing: Assignment 1]]
+
+**Amdahl's Law**: If something is not perfectly parallel, then in the limit the serial component will become the limiting factor. $ 1 / s + p / n$
