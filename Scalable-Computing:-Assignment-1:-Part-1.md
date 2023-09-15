@@ -2,8 +2,12 @@
 
 Journal Article: [Healthor: Heterogeneity-aware Flow Control in DLTs to Increase Performance and Decentralization](https://dl.acm.org/doi/10.1145/3555676)
 
+i. findings/conclusions/contributions that you find valuable
+- 1. The description of the mechanisms that lead to centralization of permissionless reputation-based DLTs.
+- 2. The work has similarities to the ideas of cognitive networks, but the solution presented in the paper is lightweight and based on metrics that can be calculated easily, no need for training new models at runtime. The authors have taken the right approach by evaluating a simple solution before reaching anything more sophisticated.
+
 ii. tech insights to you
-- 1. Reputation-based DLTs are susceptible to centralization because high-end nodes can process and produce trafic at such speeds that lower end nodes are locked out of the consensus mechanism
+- 1. Reputation-based DLTs are susceptible to centralization because high-end nodes can process and produce trafic at such speeds that lower end nodes are locked out of the consensus mechanism.
 - 2. Network failures result in wasted computational and network time, so nodes that wish the best for their neighbours (and themselves) should avoid creating situations in which network failures (dropped packets etc.) are likely to occur. Congestion may result in a node exhausting its memory resources, which may cause it to start swapping to disk wasting disk write resources. High CPU usage could cause system instability, cause the node to crash, or cause errors in the computation.
 
 iii. contributions of relevance to scalability
