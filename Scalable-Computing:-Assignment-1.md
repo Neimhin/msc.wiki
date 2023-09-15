@@ -7,6 +7,10 @@
 
 [[combined|Scalable Computing: Assignment 1: Combined]]
 
+### Slide Task
+Being able to articulate a large complex idea in a very short number of sentences.
+The task of distillation takes time and consideration.
+
 
 
 ### Assignment Questions
