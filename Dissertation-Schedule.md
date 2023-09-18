@@ -45,7 +45,7 @@
 ## Week 37. Monday 27 May 24
 - [ ] submit first draft of dissertation to Stephen Farrell
 ## Week 38. Monday 03 June 24
-
+- [ ] write a critical review of my own dissertation, serious omissions, errors in reasoning, etc.
 ## Week 39. Monday 10 June 24
 ## Week 40. Monday 17 June 24
 ## Week 41. Monday 24 June 24
