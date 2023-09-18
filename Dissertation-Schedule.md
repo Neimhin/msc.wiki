@@ -57,9 +57,3 @@
 ## Week 47. Monday 05 August 24
 ## Week 48. Monday 12 August 24
 ## Week 49. Monday 19 August 24
-## Week 50. Monday 26 August 24
-## Week 51. Monday 02 September 24
-## Week 52. Monday 09 September 24
-## Week 53. Monday 16 September 24
-## Week 54. Monday 23 September 24
-## Week 55. Monday 30 September 24
