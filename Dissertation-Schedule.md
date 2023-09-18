@@ -5,8 +5,11 @@
 ## Week 1. Monday 18 September 23
 - [ ] present project plan to Stephen Farrell (Friday 22nd September, 2pm, Stephen's office)
 ## Week 2. Monday 25 September 23
+- [ ] gather literature on the impact of plaintext SNI and ALPN for censorship
 ## Week 3. Monday 02 October 23
+- [ ] 2 page summary of the literature on the use of plaintext SNI and ALPN in censorship
 ## Week 4. Monday 09 October 23
+- [ ] survey of datasets regarding online censorship
 ## Week 5. Monday 16 October 23
 ## Week 6. Monday 23 October 23
 ## Week 7. Monday 30 October 23
@@ -40,7 +43,9 @@
 ## Week 35. Monday 13 May 24
 ## Week 36. Monday 20 May 24
 ## Week 37. Monday 27 May 24
+- [ ] submit first draft of dissertation to Stephen Farrell
 ## Week 38. Monday 03 June 24
+
 ## Week 39. Monday 10 June 24
 ## Week 40. Monday 17 June 24
 ## Week 41. Monday 24 June 24
