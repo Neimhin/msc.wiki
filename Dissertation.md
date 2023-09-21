@@ -8,7 +8,8 @@
 ## Develop a “stealthy” Encrypted Client Hello (ECH) scheme, Stephen Farrell
 The task is to develop and implement a partial equivalent to the [ECH](https://datatracker.ietf.org/doc/draft-ietf-tls-esni/) scheme, that could be adopted by co-operating TLS clients and servers but that does not “stand out” and hence could be deployed (albeit at limited scale) if the standard approach to ECH fails to be widely deployed due to blocking of the ECH ClientHello extension. The implementation may use any widely used TLS library (e.g. OpenSSL, boringssl, NSS or other equivalents). Aside from not standing out, the main requirement is to be able to hide the SNI and APLN values to be used in the TLS session.
 ### Questions
-- [ ] Is the "stealthy ECH scheme" supposed to like a normal ClientHello to prying eyes? If so, is it supposed to include faked SNI or ALPN data?
+- [ ] Is the "stealthy ECH scheme" supposed to look like a normal ClientHello to prying eyes? If so, is it supposed to include faked SNI or ALPN data?
+- - Answer: yes and yes. The requirement of a stealthy ECH scheme is that it "doesn't stand out".
 
 # ECH Background
 - Client Hello
