@@ -23,6 +23,7 @@ The task is to develop and implement a partial equivalent to the [ECH](https://d
 - - the client sends a ClientHelloOuter message which contains data encrypted with the server's public ECH key
 - - "The ClientHelloOuter contains innocuous values for sensitive extensions", i.e. it contains falsified SNI and ALPN.
 - - the ClientHelloOuter is encrypted with Hybrid Public Key Encryption [HPKE](https://datatracker.ietf.org/doc/html/draft-irtf-cfrg-hpke-12).
+- - decrypting the ClientHelloOuter on the server is not trivial because it is not known which HPKE config the client used; the recommended approach involves "rejection sampling" which seems interesting.
 - Server Name Indication [SNI](https://www.cloudflare.com/en-gb/learning/ssl/what-is-sni/)
 - - problem: one server (one IP address) may host multiple websites
 - - each website may have its own certificates
