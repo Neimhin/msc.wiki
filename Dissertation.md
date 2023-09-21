@@ -18,6 +18,8 @@ The task is to develop and implement a partial equivalent to the [ECH](https://d
 - - encrypts the full handshake between client and server
 - - protects the SNI from leaking
 - - not yet ready for internet deployment
+- - the client sends a ClientHelloOuter message which contains data encrypted with the server's public ECH key
+- - "The ClientHelloOuter contains innocuous values for sensitive extensions", i.e. it contains falsified SNI and ALPN.
 - Server Name Indication [SNI](https://www.cloudflare.com/en-gb/learning/ssl/what-is-sni/)
 - - problem: one server (one IP address) may host multiple websites
 - - each website may have its own certificates
