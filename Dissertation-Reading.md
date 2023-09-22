@@ -12,3 +12,18 @@ false positive rate and zero false negative rate. Furthermore, Disguiser reveals
 [DNS Censorship (DNS Lies) As Seen By RIPE Atlas](https://labs.ripe.net/author/stephane_bortzmeyer/dns-censorship-dns-lies-as-seen-by-ripe-atlas/)
 
 [Is It Possible for Encryption to Harm Cybersecurity?](https://labs.ripe.net/author/andrew_campling/is-it-possible-for-encryption-to-harm-cybersecurity/)
+
+[A Survey of Steganography Tools at Layers 2-4 and HTTP](https://dl.acm.org/doi/10.1145/3600160.3605058)
+>"Network Steganography was introduced in 2003" (p. 1)
+The "Information Hiding Project".
+*Backdoor.Win32.Denis* "conceals data inside a DNS tunnel for C&C communications"
+*NanoLocker*... "data is hidden in ICMP packets".
+
+> Regarding ICMP and DNS, 
+> even though they are the most used protocols in practice, 
+> we decided to leave
+> them out of this paper. 
+> This is because their widespread use
+> has led to a proliferation of easy-to-implement and very efficient monitoring measures,
+> thanks to artificial intelligence, precisely against ICMP and DNS.
+i.e. proliferation of a steganography technique weakens it.
