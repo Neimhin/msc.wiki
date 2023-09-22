@@ -27,3 +27,15 @@ The "Information Hiding Project".
 > has led to a proliferation of easy-to-implement and very efficient monitoring measures,
 > thanks to artificial intelligence, precisely against ICMP and DNS.
 i.e. proliferation of a steganography technique weakens it.
+
+**Steganography**: hide the fact that you are communicating
+**Cryptography**: hide the content of the communication
+
+There are two main purposes for steganography:
+1. protecting against the detection of secret data (data hiding)
+- 1. injective synthesizing
+- 2. generative synthesizing
+2. protecting against the removal of information (document marking)
+- 1. watermarking
+- 2. fingerprinting
+<cite>Section 2.1</cite>
