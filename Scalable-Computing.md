@@ -9,3 +9,7 @@ Lecturer: Ciaran McGoldrick
 **IPC**: Instructions per cycle, may be more than the CPU's cycles per second.
 
 **Dennard Scaling**: Power use of chips roughly in proportion with the area.
+
+# Project 1
+I have generated 100 captchas, trained a new model, and classified using that model, (it was clearly too little training because it always predicted the same 5 characters).
+I had to edit the ImageSequence class because it was giving errors during training. The problem was that it would exhaust all the files and then fail to find a new one. I decided to replenish all the files after each iteration, so not all files will be used in an epoch, but there most of them will.
